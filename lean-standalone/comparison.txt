@@ -1,0 +1,44 @@
+ℹ [3010/3016] Replayed Octic
+info: Octic.lean:332:0: 'Octic.quadrics' depends on axioms: [propext, Quot.sound]
+info: Octic.lean:333:0: 'Octic.gradients_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Octic.lean:334:0: 'Octic.model' depends on axioms: [propext, Quot.sound]
+info: Octic.lean:335:0: 'Octic.octic_model' depends on axioms: [propext, Quot.sound]
+info: Octic.lean:336:0: 'Octic.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Octic.lean:337:0: 'Octic.distinct_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Octic.lean:338:0: 'Octic.quartic_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Octic.lean:339:0: 'Octic.character_weight' depends on axioms: [propext, Quot.sound]
+info: Octic.lean:340:0: 'Octic.character_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Octic.lean:341:0: 'Octic.sextic_character_bounds' depends on axioms: [propext, Quot.sound]
+ℹ [3012/3016] Replayed Gundersen
+info: Gundersen.lean:177:0: 'Gundersen.meromorphic_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Gundersen.lean:178:0: 'Gundersen.meromorphic_eight_regular_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3013/3016] Replayed Solution
+info: Solution.lean:79:0: 'Gundersen8.meromorphic_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:80:0: 'Gundersen8.meromorphic_eight_regular_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:81:0: 'Gundersen8.quadrics_and_gradients' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:82:0: 'Gundersen8.weierstrass_octic_and_distinct_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3015/3016] Built Challenge (2.9s)
+warning: Challenge.lean:43:8: declaration uses `sorry`
+warning: Challenge.lean:57:8: declaration uses `sorry`
+warning: Challenge.lean:72:8: declaration uses `sorry`
+warning: Challenge.lean:85:8: declaration uses `sorry`
+Build completed successfully (3016 jobs).
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Exporting Challenge and Solution
+Target theorems with proofs: {'Gundersen8.meromorphic_eight': 1, 'Gundersen8.meromorphic_eight_regular_witness': 1, 'Gundersen8.quadrics_and_gradients': 1, 'Gundersen8.weierstrass_octic_and_distinct_points': 1}
+Exported axiom records: Classical.choice, Quot.sound, propext
+Quotient primitives are represented separately.
+Export records: 6050293
+Stream SHA256: f7af5e50a0646c961322ed0ddbf81cd869e99c05ed2381b37899b6324a30928b
+ 1103410 58659069 challenge.ndjson
+ 6050293 326630068 solution.ndjson
+ 7153703 385289137 total
+Running con-ron on the Solution target closure
+con-ron: accepted 48773 declarations (--verified)
+Comparing fresh local exports without the Linux sandbox
+WARNING: Sandbox disabled, this run is not trustworthy.
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

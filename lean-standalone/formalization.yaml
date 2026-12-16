@@ -1,0 +1,134 @@
+version: "v0.4"
+project:
+  name: "Affirmative solution to Gundersen's meromorphic Fermat problem at exponent eight"
+  description: >-
+    Unconditional Lean 4 formalization on canonical Mathlib v4.35.0 resolving
+    the exponent-eight case of Gundersen's Question 3.3 (published as Question
+    3.1 in Comput. Methods Funct. Theory 17, 2017): there exist three
+    nonconstant meromorphic functions f, g, h on the complex plane C satisfying
+    f^8 + g^8 + h^8 = 1. All three functions are constructed globally in
+    Mathlib's meromorphic normal form without external uniformization or lattice
+    hypotheses, by inverting an elliptic integral near a multiplier -2 fixed
+    point of the rational duplication map on y^2 = x^3 - 59x + 138 and
+    analytically continuing across rescaled disks. Every finite complex value
+    is avoided off a closed discrete set by all three functions, the equation
+    holds both codiscretely and pointwise at every simultaneous regular point,
+    and two simultaneous regular points separate all three values. Additional
+    algebraic theorems verify the quadric complete intersection and Jacobian
+    smoothness over arbitrary characteristic-zero fields, the explicit
+    Weierstrass cubic parametrization, and the finite Neron-Severi character
+    inequalities of Section 3 and Appendix A.
+  authors: ["Grzegorz Roguski"]
+  license: Apache-2.0
+  responsible_maintainers: ["Grzegorz Roguski"]
+
+classification:
+  arxiv: [math.CV, math.AG, math.NT]
+  msc2020: ["30D35", "14J29", "14H52", "14C22"]
+
+sources:
+  - title: "Elliptic solutions at exponent eight and the 384 quartics on the Fermat octic"
+    authors: ["Grzegorz Roguski"]
+    type: paper
+    location: "Companion manuscript in paper/gundersen_8.tex, Theorem 1.1, Section 3, and Appendices A-B"
+    relationship: formalizes
+    license: Apache-2.0
+    author_endorsement: participated
+    note: "Formalizes the unconditional meromorphic existence proof of Theorem 1.1 / Appendix B together with the algebraic quadric, Weierstrass, and finite character certificates."
+  - title: "Research questions on meromorphic functions and complex differential equations"
+    authors: ["Gary G. Gundersen"]
+    type: article
+    id: "https://doi.org/10.1007/s40315-016-0178-9"
+    location: "Question 3.1 (Question 3.3 in preprint arXiv:1509.02225)"
+    relationship: background
+    note: "Poses whether f^n + g^n + h^n = 1 admits three nonconstant meromorphic solutions on C at n = 7 or n = 8."
+  - title: "Research Problems in Function Theory"
+    authors: ["W. K. Hayman", "E. F. Lingham"]
+    type: other
+    id: "arXiv:1809.07200"
+    location: "Update 2.26"
+    relationship: background
+    note: "Records the classical exclusion for n >= 9 and the open status of n = 7, 8."
+  - title: "Degree-Nine Polynomial Sidon Sets, Diagonal Rational Pair Injections, and Higher-Order Sum Uniqueness"
+    authors: ["Grzegorz Roguski"]
+    type: paper
+    id: "https://doi.org/10.5281/zenodo.25206448"
+    location: "Section 1 (paragraph preceding Theorem 1.5) and Section 6.1"
+    relationship: background
+    note: "Announced the quadric pair E_theta and proved the rational Neron-Severi obstruction over Q; the present package is completely unconditional and independent of any height premise."
+
+status:
+  scope: >-
+    Unconditional global complex-plane proofs of the meromorphic existence
+    theorem at exponent eight (both codiscrete fiber avoidance and explicit two
+    regular-point separation), plus characteristic-zero proofs of the quadric
+    octic identity, Jacobian gradient independence, and explicit Weierstrass
+    cubic parametrization. Octic.lean additionally kernel-checks the finite
+    character inequalities of Section 3 and Appendix A over all 175 primitive
+    characters. Double periodicity, linear independence of eighth powers, the
+    geometric 384-quartic classification, the geometric setup of the degree-six
+    exclusion, and the Wronskian deficiency remark are written mathematics in
+    the companion manuscript.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+
+automation:
+  methods:
+    - method: agent
+      models: ["OpenAI Codex", "Google Gemini"]
+      framework: "Codex and T3 Code"
+      tool_setup: "AI-assisted mathematical research, Lean 4 proof engineering, kernel replay, and adversarial review."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "Local Apple Silicon macOS and cloud model APIs"
+      prompting_notes: "Prove global meromorphic existence on C unconditionally in Mathlib normal form without external uniformization axioms, and verify all algebraic and character identities."
+  spend_usd: "not tracked"
+  notes: "Human-directed research with substantial AI assistance in discovery, writing, formalization, and review."
+
+fidelity:
+  divergences: >-
+    All four Challenge statements are completely unconditional and use only
+    standard Mathlib definitions. In Section 1 of the manuscript, the first
+    displayed Weierstrass example divides by U_2 (verified in
+    weierstrass_octic_and_distinct_points), whereas the analytic duplication
+    proof in Appendix B and Gundersen.lean divides by U_0 = -8(x - 6)(x + 1) so
+    the denominator is manifestly nonzero at the fixed point c_0 != 6, -1. Both
+    charts give valid solutions from U_0^8 + U_3^8 = U_1^8 + U_2^8.
+
+review:
+  status: agent-reviewed
+  reviewers: ["OpenAI Codex", "Google Gemini"]
+  notes: >-
+    Independent AI review passes checked both the mathematical manuscript
+    (including the Galois action, 384-curve classification, and singular
+    degree-six exclusion) and the Lean 4 meromorphic normal-form specification.
+    All four Challenge theorems are checked against Solution by Comparator,
+    con-ron, nanoda, and Lean's default kernel. No human peer review is claimed.
+
+alignment:
+  namespace: Gundersen8
+  statements:
+    - source: "Theorem 1.1 and Appendix B (affirmative solution to Gundersen's Question 3.3 at n = 8)"
+      lean: Gundersen8.meromorphic_eight
+      module: Solution
+      status: proved
+      note: "Unconditional global meromorphic normal-form proof on C with codiscrete avoidance of every complex value and pointwise equality at every common regular point."
+    - source: "Theorem 1.1 and Appendix B (simultaneous regular-point nonconstancy witness)"
+      lean: Gundersen8.meromorphic_eight_regular_witness
+      module: Solution
+      status: proved
+      note: "Unconditional deduction supplying two simultaneous analytic points z, w in C where all three normal-form functions differ."
+    - source: "Theorem 1.1 (quadric complete intersection on S_8 and Jacobian smoothness)"
+      lean: Gundersen8.quadrics_and_gradients
+      module: Solution
+      status: proved
+      note: "Unconditional proof over any characteristic-zero field K that a^2 + b^2 = theta c d and c^2 + d^2 = theta a b (theta^4 = 2) imply a^8 + b^8 = c^8 + d^8 with independent gradients."
+    - source: "Section 1, equation (1.3) (explicit Weierstrass cubic model and separating points)"
+      lean: Gundersen8.weierstrass_octic_and_distinct_points
+      module: Solution
+      status: proved
+      note: "Unconditional proof over any characteristic-zero field K of the affine eighth-power identity on y^2 = x^3 - 59x + 138 and two curve points separating all three ratios."
+
+acknowledgements: "Lean, Mathlib, and the classical Fermat-surface and Nevanlinna theory works cited in the companion manuscript."

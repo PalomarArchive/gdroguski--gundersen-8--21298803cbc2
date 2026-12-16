@@ -1,0 +1,37 @@
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Checking Octic
+'Octic.quadrics' depends on axioms: [propext, Quot.sound]
+'Octic.gradients_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Octic.model' depends on axioms: [propext, Quot.sound]
+'Octic.octic_model' depends on axioms: [propext, Quot.sound]
+'Octic.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Octic.distinct_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Octic.quartic_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Octic.character_weight' depends on axioms: [propext, Quot.sound]
+'Octic.character_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Octic.sextic_character_bounds' depends on axioms: [propext, Quot.sound]
+Checking Doubling
+Checking LocalCurve
+Checking Continuation
+Checking CurveFunctions
+Checking Gundersen
+'Gundersen.meromorphic_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gundersen.meromorphic_eight_regular_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Solution
+'Gundersen8.meromorphic_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gundersen8.meromorphic_eight_regular_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gundersen8.quadrics_and_gradients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gundersen8.weierstrass_octic_and_distinct_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Solution
+replaying Gundersen
+replaying CurveFunctions
+replaying Continuation
+replaying LocalCurve
+replaying Doubling
+replaying Octic
+Target theorems with proofs: {'Gundersen.meromorphic_eight': 1, 'Gundersen.meromorphic_eight_regular_witness': 1}
+Exported axiom records: Classical.choice, Quot.sound, propext
+Quotient primitives are represented separately.
+Export records: 6036684
+Stream SHA256: f0eb0b3df2a082c6adf2cd1980b493057b226590ddf5624efc9b0975c2e111e5
+con-ron: accepted 48759 declarations (--verified)

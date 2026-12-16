@@ -1,0 +1,37 @@
+cff-version: "1.2.0"
+title: "Elliptic solutions at exponent eight and the 384 quartics on the Fermat octic"
+message: "Please cite this project and specify the release or commit you used."
+type: software
+authors:
+  - family-names: Roguski
+    given-names: Grzegorz
+    orcid: "https://orcid.org/0009-0005-8544-3373"
+    email: g.d.roguski@gmail.com
+repository-code: "https://github.com/gdroguski/gundersen-8"
+url: "https://github.com/gdroguski/gundersen-8"
+license: Apache-2.0
+keywords:
+  - "Gundersen's question"
+  - "Fermat octic surface"
+  - "Meromorphic functions"
+  - "Elliptic functions"
+  - "Elliptic normal quartics"
+  - "Nevanlinna theory"
+  - "Lean 4"
+  - "Formal verification"
+abstract: >-
+  This repository contains the manuscript, standalone Lean 4.35.0 formal
+  verification, and Python verification scripts resolving the exponent-eight
+  case of Gundersen's open question affirmatively: we exhibit three nonconstant
+  elliptic functions on the complex plane whose eighth powers sum to one,
+  attaining Cartan's sharp upper bound for meromorphic solutions of
+  f^n + g^n + h^n = 1. The manuscript proves that the complex Fermat octic
+  contains exactly 384 integral geometric-genus-one quartics in one symmetry
+  orbit (none with points over Q^ab), excludes common pole degrees five and
+  six, describes algebraically degenerate meromorphic solutions of image degree
+  at most six, and proves via the untwisted Wronskian 2-jet Omega_8 that every
+  meromorphic solution at exponent eight has Nevanlinna deficiency 1 along all
+  192 Fermat lines. The accompanying Lean 4 package proves global meromorphic
+  existence on C unconditionally in Mathlib normal form via analytic
+  continuation of a rational duplication contraction, together with algebraic
+  quadric, Weierstrass, and finite character certificates.

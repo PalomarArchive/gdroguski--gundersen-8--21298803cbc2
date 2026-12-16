@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Gundersen8.meromorphic_eight",
+    "Gundersen8.meromorphic_eight_regular_witness",
+    "Gundersen8.quadrics_and_gradients",
+    "Gundersen8.weierstrass_octic_and_distinct_points"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
