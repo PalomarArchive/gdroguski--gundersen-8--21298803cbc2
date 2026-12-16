@@ -3,7 +3,7 @@
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25307925-007ec6)](https://doi.org/10.5281/zenodo.25307925) [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--8544--3373-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0005-8544-3373) [![Palomar Verification](https://img.shields.io/badge/Palomar_Verification-con--ron_%2B_nanoda_%2B_Comparator_passed-2ea44f)](https://github.com/gdroguski/gundersen-8/actions/runs/49914433128)
 
 **Author:** Grzegorz Roguski ([ORCID `0009-0005-8544-3373`](https://orcid.org/0009-0005-8544-3373) · `g.d.roguski@gmail.com`)  
-**Paper:** [`paper/gundersen_8.pdf`](paper/gundersen_8.pdf) ([LaTeX source](paper/gundersen_8.tex)) · [Zenodo (`10.5281/zenodo.25307925`)](https://doi.org/10.5281/zenodo.25307925)  
+**Paper:** [`paper/gundersen_8.pdf`](paper/gundersen_8.pdf) ([LaTeX source](paper/gundersen_8.tex)) · [Zenodo `v1.0.2` (`10.5281/zenodo.25308116`)](https://doi.org/10.5281/zenodo.25308116)  
 **Lean 4 Formalization:** [`lean-standalone/`](lean-standalone/) (self-contained `Mathlib` `v4.35.0` package, **100% unconditional**, `0` `sorry` · [sandboxed `con-ron` + `nanoda` + `Comparator` run](https://github.com/gdroguski/gundersen-8/actions/runs/49914433128)) · [`verification/`](verification/) (reproducible Python symbolic & character checks)
 
 ---
@@ -125,7 +125,7 @@ python3 -EB verification/check_six.py
 
 ## Citation
 
-The BibTeX entry below cites the version-independent Concept DOI [`10.5281/zenodo.25307925`](https://doi.org/10.5281/zenodo.25307925) (see [`CITATION.cff`](CITATION.cff)):
+The BibTeX entry below cites the archived `v1.0.2` release ([`CITATION.cff`](CITATION.cff) also records the version-independent Concept DOI [`10.5281/zenodo.25307925`](https://doi.org/10.5281/zenodo.25307925)):
 
 ```bibtex
 @misc{roguski2026gundersen8,
@@ -134,8 +134,8 @@ The BibTeX entry below cites the version-independent Concept DOI [`10.5281/zenod
   version      = {v1.0.2},
   year         = {2026},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25307925},
-  url          = {https://doi.org/10.5281/zenodo.25307925}
+  doi          = {10.5281/zenodo.25308116},
+  url          = {https://doi.org/10.5281/zenodo.25308116}
 }
 ```
 

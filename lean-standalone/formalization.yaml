@@ -30,7 +30,7 @@ sources:
   - title: "Elliptic solutions at exponent eight and the 384 quartics on the Fermat octic"
     authors: ["Grzegorz Roguski"]
     type: paper
-    id: "https://doi.org/10.5281/zenodo.25307925"
+    id: "https://doi.org/10.5281/zenodo.25308116"
     location: "Companion manuscript in paper/gundersen_8.tex, Theorem 1.1, Section 3, and Appendices A-B"
     relationship: formalizes
     license: Apache-2.0
