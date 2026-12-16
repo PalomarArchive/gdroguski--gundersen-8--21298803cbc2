@@ -8,7 +8,12 @@ authors:
     orcid: "https://orcid.org/0009-0005-8544-3373"
     email: g.d.roguski@gmail.com
 repository-code: "https://github.com/gdroguski/gundersen-8"
+url: "https://doi.org/10.5281/zenodo.25307925"
 license: Apache-2.0
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25307925"
+    description: "Zenodo Concept DOI (resolves to the latest version)"
 keywords:
   - "Gundersen's question"
   - "Fermat octic surface"
@@ -28,9 +33,10 @@ abstract: >-
   contains exactly 384 integral geometric-genus-one quartics in one symmetry
   orbit (none with points over Q^ab), excludes common pole degrees five and
   six, describes algebraically degenerate meromorphic solutions of image degree
-  at most six, and proves via the untwisted Wronskian 2-jet Omega_8 that every
-  meromorphic solution at exponent eight has Nevanlinna deficiency 1 along all
-  192 Fermat lines. The accompanying Lean 4 package proves global meromorphic
+  at most six, and proves via the untwisted Wronskian 2-jet Omega_8 that outside
+  a small zero set every meromorphic solution at exponent eight has common
+  simple poles, disjoint simple zeros, and avoids all 48 Fermat coordinate
+  vertices. The accompanying Lean 4 package proves global meromorphic
   existence on C unconditionally in Mathlib normal form via analytic
   continuation of a rational duplication contraction, together with algebraic
   quadric, Weierstrass, and finite character certificates.

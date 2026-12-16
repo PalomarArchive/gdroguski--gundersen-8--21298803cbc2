@@ -48,7 +48,7 @@ See [`verified.txt`](verified.txt) for the local verification transcript (`leanc
 | `Gundersen8.quadrics_and_gradients` | Over any characteristic-zero field $K$, $a^2+b^2=\theta cd$ and $c^2+d^2=\theta ab$ ($\theta^4=2$) imply $a^8+b^8=c^8+d^8$ with linearly independent gradients at every nonzero projective point | **None (Unconditional)** |
 | `Gundersen8.weierstrass_octic_and_distinct_points` | Over any characteristic-zero field $K$, the explicit polynomial ratios on $y^2 = x^3 - 59x + 138$ satisfy the affine octic equation wherever $U_2 \ne 0$ and take distinct values at two curve points | **None (Unconditional)** |
 
-Double periodicity, linear independence of $f^8, g^8, h^8$, the geometric setup of the $384$-quartic classification and degree-six exclusion, and the Wronskian $2$-jet deficiency bound are written mathematical proofs in [`../paper/gundersen_8.pdf`](../paper/gundersen_8.pdf).
+Double periodicity, linear independence of $f^8, g^8, h^8$, the geometric setup of the $384$-quartic classification and degree-six exclusion, and the Wronskian $2$-jet pole and coordinate-vertex bound are written mathematical proofs in [`../paper/gundersen_8.pdf`](../paper/gundersen_8.pdf).
 
 ## Comparator and Palomar Submission
 

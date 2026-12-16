@@ -30,6 +30,7 @@ sources:
   - title: "Elliptic solutions at exponent eight and the 384 quartics on the Fermat octic"
     authors: ["Grzegorz Roguski"]
     type: paper
+    id: "https://doi.org/10.5281/zenodo.25307925"
     location: "Companion manuscript in paper/gundersen_8.tex, Theorem 1.1, Section 3, and Appendices A-B"
     relationship: formalizes
     license: Apache-2.0
@@ -67,7 +68,8 @@ status:
     character inequalities of Section 3 and Appendix A over all 175 primitive
     characters. Double periodicity, linear independence of eighth powers, the
     geometric 384-quartic classification, the geometric setup of the degree-six
-    exclusion, and the Wronskian deficiency remark are written mathematics in
+    exclusion, and the Wronskian 2-jet pole and coordinate-vertex structure
+    proposition are written mathematics in
     the companion manuscript.
   sorry_count: 0
   sorry_in_definitions: 0
