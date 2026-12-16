@@ -1,10 +1,10 @@
 # Elliptic Solutions at Exponent Eight and the 384 Quartics on the Fermat Octic
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25307925-007ec6)](https://doi.org/10.5281/zenodo.25307925) [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--8544--3373-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0005-8544-3373) [![Palomar Verification](https://img.shields.io/badge/Palomar_Verification-con--ron_%2B_nanoda_%2B_Comparator_passed-2ea44f)](https://github.com/gdroguski/gundersen-8/actions/runs/49919604877)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25307925-007ec6)](https://doi.org/10.5281/zenodo.25307925) [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--8544--3373-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0005-8544-3373) [![Palomar Verification](https://img.shields.io/badge/Palomar_Verification-con--ron_%2B_nanoda_%2B_Comparator_passed-2ea44f)](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/49922124773)
 
 **Author:** Grzegorz Roguski ([ORCID `0009-0005-8544-3373`](https://orcid.org/0009-0005-8544-3373) · `g.d.roguski@gmail.com`)  
 **Paper:** [`paper/gundersen_8.pdf`](paper/gundersen_8.pdf) ([LaTeX source](paper/gundersen_8.tex)) · [Zenodo `v1.0.2` (`10.5281/zenodo.25308116`)](https://doi.org/10.5281/zenodo.25308116)  
-**Lean 4 Formalization:** [`lean-standalone/`](lean-standalone/) (self-contained `Mathlib` `v4.35.0` package, **100% unconditional**, `0` `sorry` · [sandboxed `con-ron` + `nanoda` + `Comparator` run](https://github.com/gdroguski/gundersen-8/actions/runs/49919604877)) · [`verification/`](verification/) (reproducible Python symbolic & character checks)
+**Lean 4 Formalization:** [`lean-standalone/`](lean-standalone/) (self-contained `Mathlib` `v4.35.0` package, **100% unconditional**, `0` `sorry` · [Palomar dual-kernel + `Comparator` run](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/49922124773) · [repo CI run](https://github.com/gdroguski/gundersen-8/actions/runs/49919604877)) · [`verification/`](verification/) (reproducible Python symbolic & character checks)
 
 ---
 
