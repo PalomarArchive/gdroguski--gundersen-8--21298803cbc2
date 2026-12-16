@@ -1,10 +1,10 @@
 # Elliptic Solutions at Exponent Eight and the 384 Quartics on the Fermat Octic
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0005--8544--3373-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0005-8544-3373) [![Lean 4](https://img.shields.io/badge/Lean_4-v4.35.0_(0_sorry,_unconditional)-blue)](lean-standalone/) [![Verification](https://img.shields.io/badge/Local_Kernels-con--ron_%2B_nanoda_%2B_Comparator_passed-2ea44f)](lean-standalone/comparison.txt)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0005--8544--3373-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0005-8544-3373) [![Palomar Verification](https://img.shields.io/badge/Palomar_Verification-con--ron_%2B_nanoda_%2B_Comparator_passed-2ea44f)](https://github.com/gdroguski/gundersen-8/actions/runs/49914433128)
 
 **Author:** Grzegorz Roguski ([ORCID `0009-0005-8544-3373`](https://orcid.org/0009-0005-8544-3373) · `g.d.roguski@gmail.com`)  
 **Paper:** [`paper/gundersen_8.pdf`](paper/gundersen_8.pdf) ([LaTeX source](paper/gundersen_8.tex))  
-**Lean 4 Formalization:** [`lean-standalone/`](lean-standalone/) (self-contained `Mathlib` `v4.35.0` package, **100% unconditional**, `0` `sorry`) · [`verification/`](verification/) (reproducible Python symbolic & character checks)
+**Lean 4 Formalization:** [`lean-standalone/`](lean-standalone/) (self-contained `Mathlib` `v4.35.0` package, **100% unconditional**, `0` `sorry` · [sandboxed `con-ron` + `nanoda` + `Comparator` run](https://github.com/gdroguski/gundersen-8/actions/runs/49914433128)) · [`verification/`](verification/) (reproducible Python symbolic & character checks)
 
 ---
 
@@ -110,7 +110,8 @@ cd lean-standalone
 lake exe cache get
 lake build
 ```
-Every theorem uses only the standard axioms `[propext, Classical.choice, Quot.sound]` (`0` `sorry`, `0` `native_decide`). See [`lean-standalone/README.md`](lean-standalone/README.md) for clean proof replay (`REPLAY=1 EXTERNAL=1 ./verify.sh`, transcript in [`verified.txt`](lean-standalone/verified.txt), `48,759` declarations verified by `con-ron`) and local multi-kernel comparison (`./compare-local.sh --trusted-local`, transcript in [`comparison.txt`](lean-standalone/comparison.txt): `Comparator`, `con-ron` on `48,773` declarations, `nanoda`, and Lean's default kernel).
+Every theorem uses only the standard axioms `[propext, Classical.choice, Quot.sound]` (`0` `sorry`, `0` `native_decide`). See [`lean-standalone/README.md`](lean-standalone/README.md) for clean proof replay (`REPLAY=1 EXTERNAL=1 ./verify.sh`, transcript in [`verified.txt`](lean-standalone/verified.txt), `48,759` declarations verified by `con-ron`) and local multi-kernel comparison (`./compare-local.sh --trusted-local`, transcript in [`comparison.txt`](lean-standalone/comparison.txt)). Public sandboxed verification checking [`Challenge.lean`](lean-standalone/Challenge.lean) against [`Solution.lean`](lean-standalone/Solution.lean) with `Comparator` (`bubblewrap v0.12.0`) and the independent Lean kernels `con-ron` (`48,773` declarations) and `nanoda` (at commit `7073a57`) is available at:
+* **Sandboxed Palomar preflight verification run:** [`gdroguski/gundersen-8` run `#49914433128`](https://github.com/gdroguski/gundersen-8/actions/runs/49914433128)
 
 ### Compiling the Paper (`paper/`) & Running Python Checks (`verification/`)
 ```bash
