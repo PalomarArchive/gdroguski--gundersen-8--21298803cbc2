@@ -1,10 +1,10 @@
 # Elliptic Solutions at Exponent Eight and the 384 Quartics on the Fermat Octic
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25307925-007ec6)](https://doi.org/10.5281/zenodo.25307925) [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--8544--3373-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0005-8544-3373) [![Palomar Verification](https://img.shields.io/badge/Palomar_Verification-con--ron_%2B_nanoda_%2B_Comparator_passed-2ea44f)](https://github.com/gdroguski/gundersen-8/actions/runs/49914433128)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25307925-007ec6)](https://doi.org/10.5281/zenodo.25307925) [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--8544--3373-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0005-8544-3373) [![Palomar Verification](https://img.shields.io/badge/Palomar_Verification-con--ron_%2B_nanoda_%2B_Comparator_passed-2ea44f)](https://github.com/gdroguski/gundersen-8/actions/runs/49919604877)
 
 **Author:** Grzegorz Roguski ([ORCID `0009-0005-8544-3373`](https://orcid.org/0009-0005-8544-3373) · `g.d.roguski@gmail.com`)  
 **Paper:** [`paper/gundersen_8.pdf`](paper/gundersen_8.pdf) ([LaTeX source](paper/gundersen_8.tex)) · [Zenodo `v1.0.2` (`10.5281/zenodo.25308116`)](https://doi.org/10.5281/zenodo.25308116)  
-**Lean 4 Formalization:** [`lean-standalone/`](lean-standalone/) (self-contained `Mathlib` `v4.35.0` package, **100% unconditional**, `0` `sorry` · [sandboxed `con-ron` + `nanoda` + `Comparator` run](https://github.com/gdroguski/gundersen-8/actions/runs/49914433128)) · [`verification/`](verification/) (reproducible Python symbolic & character checks)
+**Lean 4 Formalization:** [`lean-standalone/`](lean-standalone/) (self-contained `Mathlib` `v4.35.0` package, **100% unconditional**, `0` `sorry` · [sandboxed `con-ron` + `nanoda` + `Comparator` run](https://github.com/gdroguski/gundersen-8/actions/runs/49919604877)) · [`verification/`](verification/) (reproducible Python symbolic & character checks)
 
 ---
 
@@ -110,8 +110,8 @@ cd lean-standalone
 lake exe cache get
 lake build
 ```
-Every theorem uses only the standard axioms `[propext, Classical.choice, Quot.sound]` (`0` `sorry`, `0` `native_decide`). See [`lean-standalone/README.md`](lean-standalone/README.md) for clean proof replay (`REPLAY=1 EXTERNAL=1 ./verify.sh`, transcript in [`verified.txt`](lean-standalone/verified.txt), `48,759` declarations verified by `con-ron`) and local multi-kernel comparison (`./compare-local.sh --trusted-local`, transcript in [`comparison.txt`](lean-standalone/comparison.txt)). Public sandboxed verification checking [`Challenge.lean`](lean-standalone/Challenge.lean) against [`Solution.lean`](lean-standalone/Solution.lean) with `Comparator` (`bubblewrap v0.12.0`) and the independent Lean kernels `con-ron` (`48,773` declarations) and `nanoda` (at commit `7073a57`) is available at:
-* **Sandboxed Palomar preflight verification run:** [`gdroguski/gundersen-8` run `#49914433128`](https://github.com/gdroguski/gundersen-8/actions/runs/49914433128)
+Every theorem uses only the standard axioms `[propext, Classical.choice, Quot.sound]` (`0` `sorry`, `0` `native_decide`). See [`lean-standalone/README.md`](lean-standalone/README.md) for clean proof replay (`REPLAY=1 EXTERNAL=1 ./verify.sh`, transcript in [`verified.txt`](lean-standalone/verified.txt), `48,759` declarations verified by `con-ron`) and local multi-kernel comparison (`./compare-local.sh --trusted-local`, transcript in [`comparison.txt`](lean-standalone/comparison.txt)). Public sandboxed verification checking [`Challenge.lean`](lean-standalone/Challenge.lean) against [`Solution.lean`](lean-standalone/Solution.lean) with `Comparator` (`bubblewrap v0.12.0`) and the independent Lean kernels `con-ron` (`48,773` declarations) and `nanoda` (at commit `2a2e47c`) is available at:
+* **Sandboxed Palomar preflight verification run:** [`gdroguski/gundersen-8` run `#49919604877`](https://github.com/gdroguski/gundersen-8/actions/runs/49919604877)
 
 ### Compiling the Paper (`paper/`) & Running Python Checks (`verification/`)
 ```bash
