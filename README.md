@@ -111,7 +111,8 @@ lake exe cache get
 lake build
 ```
 Every theorem uses only the standard axioms `[propext, Classical.choice, Quot.sound]` (`0` `sorry`, `0` `native_decide`). See [`lean-standalone/README.md`](lean-standalone/README.md) for clean proof replay (`REPLAY=1 EXTERNAL=1 ./verify.sh`, transcript in [`verified.txt`](lean-standalone/verified.txt), `48,759` declarations verified by `con-ron`) and local multi-kernel comparison (`./compare-local.sh --trusted-local`, transcript in [`comparison.txt`](lean-standalone/comparison.txt)). Public sandboxed verification checking [`Challenge.lean`](lean-standalone/Challenge.lean) against [`Solution.lean`](lean-standalone/Solution.lean) with `Comparator` (`bubblewrap v0.12.0`) and the independent Lean kernels `con-ron` (`48,773` declarations) and `nanoda` (at commit `2a2e47c`) is available at:
-* **Sandboxed Palomar preflight verification run:** [`gdroguski/gundersen-8` run `#49919604877`](https://github.com/gdroguski/gundersen-8/actions/runs/49919604877)
+* **Official Palomar Registry verification run:** [`PalomarRegistry/PalomarSubmission` run `#49922124773`](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/49922124773) *(queued for Palomar Registry publication)*
+* **Repository preflight workflow run:** [`gdroguski/gundersen-8` run `#49919604877`](https://github.com/gdroguski/gundersen-8/actions/runs/49919604877)
 
 ### Compiling the Paper (`paper/`) & Running Python Checks (`verification/`)
 ```bash

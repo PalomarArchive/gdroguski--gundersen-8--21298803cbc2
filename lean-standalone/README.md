@@ -61,7 +61,7 @@ Double periodicity, linear independence of $f^8, g^8, h^8$, the geometric setup 
 | Formalization metadata | [`lean-standalone/formalization.yaml`](formalization.yaml) |
 | License | [Root Apache 2.0 license](../LICENSE) |
 
-The manual GitHub workflow [`.github/workflows/palomar-preflight.yml`](../.github/workflows/palomar-preflight.yml) runs the pinned sandboxed `PalomarSubmission` pipeline (`Comparator` + `con-ron` + `nanoda`) on the selected GitHub commit prior to official registry submission ([passing sandboxed run `#49919604877` at `2a2e47c`](https://github.com/gdroguski/gundersen-8/actions/runs/49919604877): `Comparator`, `con-ron` on `48,773` declarations, and `nanoda`).
+The manual GitHub workflow [`.github/workflows/palomar-preflight.yml`](../.github/workflows/palomar-preflight.yml) runs the pinned sandboxed `PalomarSubmission` pipeline (`Comparator` + `con-ron` + `nanoda`) on the selected GitHub commit ([repository preflight run `#49919604877`](https://github.com/gdroguski/gundersen-8/actions/runs/49919604877) and [official `PalomarRegistry/PalomarSubmission` verification run `#49922124773`](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/49922124773) at commit `2a2e47c`: `Comparator`, `con-ron` on `48,773` declarations, and `nanoda`).
 
 For a **trusted local checkout only** on macOS (where `Comparator`'s Linux `bubblewrap` sandbox is unavailable), [`compare-local.sh`](compare-local.sh) exports the four targets, audits the NDJSON proof stream, runs `con-ron --verified`, and runs `lake comparator` (`nanoda` + Lean default kernel):
 
