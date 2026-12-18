@@ -12,7 +12,10 @@ open Filter Set
 
 /-- Affirmative resolution of Gundersen's Question 3.3 (published Question 3.1)
 at exponent eight on the whole complex plane `ℂ`, in `Mathlib` meromorphic
-normal form and with codiscrete fibers at every finite value. -/
+normal form: for each finite value, all three functions avoid that value
+outside a closed discrete set that may depend on the value, and
+`f z ^ 8 + g z ^ 8 + h z ^ 8 = 1` holds both codiscretely and at every common
+analytic point. -/
 theorem Gundersen8.meromorphic_eight :
     ∃ f g h : ℂ → ℂ,
       Meromorphic f ∧ Meromorphic g ∧ Meromorphic h ∧
@@ -26,7 +29,9 @@ theorem Gundersen8.meromorphic_eight :
 /-- Pointwise regular-point formulation of `Gundersen8.meromorphic_eight`:
 supplies normal-form meromorphic functions `f, g, h` on `ℂ` satisfying
 `f z ^ 8 + g z ^ 8 + h z ^ 8 = 1` at every common analytic point together with
-two common analytic points `z, w : ℂ` where `f z ≠ f w`, `g z ≠ g w`, and `h z ≠ h w`. -/
+the existence of two common analytic points `z, w : ℂ` at which each of `f`,
+`g`, and `h` changes value between the points (`f z ≠ f w`, `g z ≠ g w`, and
+`h z ≠ h w`). -/
 theorem Gundersen8.meromorphic_eight_regular_witness :
     ∃ f g h : ℂ → ℂ,
       Meromorphic f ∧ Meromorphic g ∧ Meromorphic h ∧
@@ -39,9 +44,11 @@ theorem Gundersen8.meromorphic_eight_regular_witness :
         f z ≠ f w ∧ g z ≠ g w ∧ h z ≠ h w :=
   Gundersen.meromorphic_eight_regular_witness
 
-/-- Algebraic complete-intersection and Jacobian smoothness certificate for
-`E_θ : a^2 + b^2 = θ c d, c^2 + d^2 = θ a b` (`θ^4 = 2`) on `a^8 + b^8 = c^8 + d^8`
-over an arbitrary characteristic-zero field. -/
+/-- Octic containment and Jacobian gradient-independence certificate for the
+quadric equations `a^2 + b^2 = θ c d`, `c^2 + d^2 = θ a b` over any
+characteristic-zero field `K` given `θ : K` with `θ^4 = 2`: every common zero
+satisfies `a^8 + b^8 = c^8 + d^8`, and the two quadric gradients are linearly
+independent at every nonzero common zero. -/
 theorem Gundersen8.quadrics_and_gradients
     {K : Type*} [Field K] [CharZero K] (θ a b c d : K) (hθ : θ ^ 4 = 2)
     (h₁ : a ^ 2 + b ^ 2 = θ * (c * d)) (h₂ : c ^ 2 + d ^ 2 = θ * (a * b)) :
@@ -54,8 +61,11 @@ theorem Gundersen8.quadrics_and_gradients
   ⟨Octic.quadrics θ a b c d hθ h₁ h₂,
     fun hn L M ha hb hc hd => Octic.gradients_independent θ a b c d L M hθ h₁ h₂ hn ha hb hc hd⟩
 
-/-- Explicit Weierstrass cubic parametrization on `y^2 = x^3 - 59 x + 138`
-and two curve points in the same affine chart distinguishing all three eighth-power summands. -/
+/-- Over any characteristic-zero field `K` containing coefficients `i, β, η`
+satisfying `i^2 = -1`, `β^8 = 2`, and `η^8 = -1`, the coordinate ratios on
+`y^2 = x^3 - 59 x + 138` satisfy the affine eighth-power identity wherever
+`U₂ x y ≠ 0`, and there exist two curve points in that chart between which
+each coordinate ratio changes value, before exponentiation. -/
 theorem Gundersen8.weierstrass_octic_and_distinct_points
     {K : Type*} [Field K] [CharZero K] (i β η : K)
     (hi : i ^ 2 = -1) (hβ : β ^ 8 = 2) (hη : η ^ 8 = -1) :

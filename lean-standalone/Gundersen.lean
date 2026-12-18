@@ -9,8 +9,9 @@ public import Mathlib.Analysis.Meromorphic.NormalForm
 The proof takes place on the complex plane. Equalities of meromorphic functions
 are expressed off a closed discrete exceptional set. Nonconstancy is required
 even after changing representatives there. The final statements also supply
-normal representatives, pointwise equality at every common regular point, and
-two explicit simultaneous regular points where all three values differ.
+normal representatives, pointwise equality at every common analytic point, and
+the existence of two common analytic points at which each of `f`, `g`, and `h`
+changes value between the points.
 -/
 @[expose] public section
 noncomputable section
@@ -121,9 +122,10 @@ open scoped Topology
 
 /-- Gundersen's Question 3.3, the exponent-eight case (arXiv:1509.02225).
 All three functions are meromorphic in normal form on the whole complex plane.
-Every finite value is avoided off a closed discrete set by all three functions.
-In particular no function is constant even after changing its values at poles.
-The equation holds as a meromorphic identity and at every common regular point. -/
+For each finite value, all three functions avoid that value outside a closed
+discrete set that may depend on the value. In particular no function is constant
+even after changing its values at poles. The equation holds both codiscretely
+and at every common analytic point. -/
 theorem Gundersen.meromorphic_eight :
     ∃ f g h : ℂ → ℂ,
       Meromorphic f ∧ Meromorphic g ∧ Meromorphic h ∧
@@ -153,8 +155,9 @@ theorem Gundersen.meromorphic_eight :
 
 /-- Pointwise regular-point consequence of `Gundersen.meromorphic_eight`:
 exhibits three normal-form meromorphic functions on `ℂ` satisfying
-`f z ^ 8 + g z ^ 8 + h z ^ 8 = 1` at every simultaneous analytic point together
-with two simultaneous analytic points `z, w : ℂ` where all three functions differ. -/
+`f z ^ 8 + g z ^ 8 + h z ^ 8 = 1` at every common analytic point together
+with the existence of two common analytic points `z, w : ℂ` at which each of
+`f`, `g`, and `h` changes value between the points. -/
 theorem Gundersen.meromorphic_eight_regular_witness :
     ∃ f g h : ℂ → ℂ,
       Meromorphic f ∧ Meromorphic g ∧ Meromorphic h ∧

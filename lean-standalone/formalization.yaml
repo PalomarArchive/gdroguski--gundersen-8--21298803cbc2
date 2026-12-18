@@ -10,14 +10,20 @@ project:
     Mathlib's meromorphic normal form without external uniformization or lattice
     hypotheses, by inverting an elliptic integral near a multiplier -2 fixed
     point of the rational duplication map on y^2 = x^3 - 59x + 138 and
-    analytically continuing across rescaled disks. Every finite complex value
-    is avoided off a closed discrete set by all three functions, the equation
-    holds both codiscretely and pointwise at every simultaneous regular point,
-    and two simultaneous regular points separate all three values. Additional
-    algebraic theorems verify the quadric complete intersection and Jacobian
-    smoothness over arbitrary characteristic-zero fields, the explicit
-    Weierstrass cubic parametrization, and the finite Neron-Severi character
-    inequalities of Section 3 and Appendix A.
+    analytically continuing across rescaled disks. For each finite complex
+    value, all three functions avoid that value outside a closed discrete set
+    that may depend on the value, the equation holds both codiscretely and
+    pointwise at every common analytic point, and there exist two common
+    analytic points at which each of f, g, and h changes value between the
+    points. Additional algebraic theorems prove octic containment and linear
+    independence of the two quadric gradients at nonzero common zeros over any
+    characteristic-zero field given theta^4 = 2 (while the projective
+    complete-intersection, connectedness, and genus arguments are established in
+    the written manuscript), prove the affine eighth-power identity and
+    coordinate-ratio value change before exponentiation on y^2 = x^3 - 59x + 138
+    over any characteristic-zero field containing coefficients satisfying
+    i^2 = -1, beta^8 = 2, and eta^8 = -1, and kernel-check the finite
+    Neron-Severi character inequalities of Section 3 and Appendix A.
   authors: ["Grzegorz Roguski"]
   license: Apache-2.0
   responsible_maintainers: ["Grzegorz Roguski"]
@@ -35,7 +41,7 @@ sources:
     relationship: formalizes
     license: Apache-2.0
     author_endorsement: participated
-    note: "Formalizes the unconditional meromorphic existence proof of Theorem 1.1 / Appendix B together with the algebraic quadric, Weierstrass, and finite character certificates."
+    note: "Formalizes the unconditional meromorphic existence proof of Theorem 1.1 and Appendix B together with octic containment and independence of the two quadric gradients at nonzero common zeros (given theta^4 = 2), the Weierstrass affine identity and coordinate-ratio separation before exponentiation (over characteristic-zero fields containing coefficients with i^2 = -1, beta^8 = 2, and eta^8 = -1), and the finite character bounds; projective complete-intersection, connectedness, and genus arguments are part of the written proof in the manuscript."
   - title: "Research questions on meromorphic functions and complex differential equations"
     authors: ["Gary G. Gundersen"]
     type: article
@@ -61,16 +67,22 @@ sources:
 status:
   scope: >-
     Unconditional global complex-plane proofs of the meromorphic existence
-    theorem at exponent eight (both codiscrete fiber avoidance and explicit two
-    regular-point separation), plus characteristic-zero proofs of the quadric
-    octic identity, Jacobian gradient independence, and explicit Weierstrass
-    cubic parametrization. Octic.lean additionally kernel-checks the finite
-    character inequalities of Section 3 and Appendix A over all 175 primitive
-    characters. Double periodicity, linear independence of eighth powers, the
+    theorem at exponent eight (for each finite value, avoidance of that value
+    by all three functions outside a closed discrete set that may depend on the
+    value, plus existence of two common analytic points at which each of f, g,
+    and h changes value between the points), together with characteristic-zero
+    proofs of octic containment and independence of the two quadric gradients
+    at nonzero common zeros (given theta^4 = 2), and of the affine eighth-power
+    identity and coordinate-ratio separation before exponentiation on
+    y^2 = x^3 - 59x + 138 over characteristic-zero fields containing
+    coefficients satisfying i^2 = -1, beta^8 = 2, and eta^8 = -1. Octic.lean
+    additionally kernel-checks the finite character inequalities of Section 3
+    and Appendix A over all 175 primitive characters. The projective
+    complete-intersection, connectedness, and genus arguments for the quadric
+    locus, double periodicity, linear independence of eighth powers, the
     geometric 384-quartic classification, the geometric setup of the degree-six
     exclusion, and the Wronskian 2-jet pole and coordinate-vertex structure
-    proposition are written mathematics in
-    the companion manuscript.
+    proposition are written mathematics in the companion manuscript.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: [propext, Classical.choice, Quot.sound]
@@ -91,12 +103,14 @@ automation:
 
 fidelity:
   divergences: >-
-    All four Challenge statements are completely unconditional and use only
-    standard Mathlib definitions. In Section 1 of the manuscript, the first
-    displayed Weierstrass example divides by U_2 (verified in
-    weierstrass_octic_and_distinct_points), whereas the analytic duplication
-    proof in Appendix B and Gundersen.lean divides by U_0 = -8(x - 6)(x + 1) so
-    the denominator is manifestly nonzero at the fixed point c_0 != 6, -1. Both
+    None of the four Challenge statements assumes any unproven conjecture or
+    custom definition; all four use only standard Lean and Mathlib vocabulary.
+    In Section 1 of the manuscript, the first displayed Weierstrass example
+    divides by U_2 (verified in weierstrass_octic_and_distinct_points over
+    characteristic-zero fields containing coefficients with i^2 = -1,
+    beta^8 = 2, and eta^8 = -1), whereas the analytic duplication proof in
+    Appendix B and Gundersen.lean divides by U_0 = -8(x - 6)(x + 1) so the
+    denominator is manifestly nonzero at the fixed point c_0 != 6, -1. Both
     charts give valid solutions from U_0^8 + U_3^8 = U_1^8 + U_2^8.
 
 review:
@@ -116,21 +130,21 @@ alignment:
       lean: Gundersen8.meromorphic_eight
       module: Solution
       status: proved
-      note: "Unconditional global meromorphic normal-form proof on C with codiscrete avoidance of every complex value and pointwise equality at every common regular point."
-    - source: "Theorem 1.1 and Appendix B (simultaneous regular-point nonconstancy witness)"
+      note: "Unconditional global meromorphic normal-form proof on C: for each finite value, all three functions avoid that value outside a closed discrete set that may depend on the value, and f^8 + g^8 + h^8 = 1 holds codiscretely and at every common analytic point."
+    - source: "Theorem 1.1 and Appendix B (two-point analytic nonconstancy witness)"
       lean: Gundersen8.meromorphic_eight_regular_witness
       module: Solution
       status: proved
-      note: "Unconditional deduction supplying two simultaneous analytic points z, w in C where all three normal-form functions differ."
-    - source: "Theorem 1.1 (quadric complete intersection on S_8 and Jacobian smoothness)"
+      note: "Unconditional deduction supplying normal-form meromorphic solutions f, g, h on C together with the existence of two common analytic points z, w in C at which each of f, g, and h changes value between the points."
+    - source: "Theorem 1.1 (octic containment and Jacobian gradient independence for the quadric equations)"
       lean: Gundersen8.quadrics_and_gradients
       module: Solution
       status: proved
-      note: "Unconditional proof over any characteristic-zero field K that a^2 + b^2 = theta c d and c^2 + d^2 = theta a b (theta^4 = 2) imply a^8 + b^8 = c^8 + d^8 with independent gradients."
-    - source: "Section 1, equation (1.3) (explicit Weierstrass cubic model and separating points)"
+      note: "Proves over any characteristic-zero field K (given theta^4 = 2) octic containment a^8 + b^8 = c^8 + d^8 and independence of the two quadric gradients at nonzero common zeros of a^2 + b^2 = theta c d and c^2 + d^2 = theta a b; projective complete-intersection, connectedness, and genus arguments are established in the manuscript."
+    - source: "Section 1, equation (1.3) (Weierstrass affine octic identity and coordinate-ratio separation)"
       lean: Gundersen8.weierstrass_octic_and_distinct_points
       module: Solution
       status: proved
-      note: "Unconditional proof over any characteristic-zero field K of the affine eighth-power identity on y^2 = x^3 - 59x + 138 and two curve points separating all three ratios."
+      note: "Proves over any characteristic-zero field K containing coefficients satisfying i^2 = -1, beta^8 = 2, and eta^8 = -1 that the coordinate ratios on y^2 = x^3 - 59x + 138 satisfy the affine eighth-power identity wherever U_2 != 0, and exhibits two curve points in that chart between which each coordinate ratio changes value, before exponentiation."
 
 acknowledgements: "Lean, Mathlib, and the classical Fermat-surface and Nevanlinna theory works cited in the companion manuscript."

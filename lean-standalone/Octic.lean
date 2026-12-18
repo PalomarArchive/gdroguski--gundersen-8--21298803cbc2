@@ -60,8 +60,9 @@ private theorem block (L M θ a b : K) (h : ¬ (a = 0 ∧ b = 0))
     linear_combination 2*L*hb + M*θ*ha
   exact h ⟨(mul_eq_zero.mp h₁).resolve_left hn', (mul_eq_zero.mp h₂).resolve_left hn'⟩
 
-/-- Direct Jacobian test. No nontrivial linear combination of the
-two gradients vanishes at a geometric point of the intersection. -/
+/-- Direct Jacobian test: over any characteristic-zero field containing `θ` with
+`θ^4 = 2`, no nontrivial linear combination of the two quadric gradients
+vanishes at a nonzero common zero. -/
 theorem gradients_independent [CharZero K] (θ a b c d L M : K) (hθ : θ^4 = 2)
     (h₁ : a^2 + b^2 = θ * (c*d)) (h₂ : c^2 + d^2 = θ * (a*b))
     (hn : ¬ (a = 0 ∧ b = 0 ∧ c = 0 ∧ d = 0))
@@ -123,7 +124,9 @@ theorem octic_model (i β x y : K) (hi : i^2 = -1) (hβ : β^8 = 2)
   obtain ⟨h₁,h₂⟩ := model i β x y hi hβ hxy
   exact quadrics _ _ _ _ _ ht h₁ h₂
 
-/-- For d = U₂ ≠ 0, the three coordinate ratios give the affine identity. -/
+/-- Over any field containing `i`, `β`, `η` with `i^2 = -1`, `β^8 = 2`, and
+`η^8 = -1`, for `d = U₂ ≠ 0` the three coordinate ratios satisfy the affine
+eighth-power identity. -/
 theorem solution (i β η x y : K) (hi : i^2 = -1) (hβ : β^8 = 2) (hη : η^8 = -1)
     (hxy : y^2 = x^3 - 59*x + 138) (hd : U₂ i β x y ≠ 0) :
     (U₀ x / U₂ i β x y)^8 + (U₃ β x y / U₂ i β x y)^8 +
@@ -132,8 +135,10 @@ theorem solution (i β η x y : K) (hi : i^2 = -1) (hβ : β^8 = 2) (hη : η^8 
 
 variable [CharZero K]
 
-/-- Two explicit points in the same affine chart distinguish the values
-of each of the three coordinate functions. -/
+/-- Over any characteristic-zero field containing `i`, `β`, `η` with `i^2 = -1`,
+`β^8 = 2`, and `η^8 = -1`, two curve points in the chart `U₂ ≠ 0` witness that
+each of the three coordinate ratios changes value between the two points,
+before exponentiation. -/
 theorem distinct_values (i β η : K) (hi : i^2 = -1) (hβ : β^8 = 2) (hη : η^8 = -1) :
     ∃ x y u v : K,
       y^2 = x^3 - 59*x + 138 ∧ v^2 = u^3 - 59*u + 138 ∧
